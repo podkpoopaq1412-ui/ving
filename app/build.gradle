@@ -1,0 +1,28 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ving.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.ving.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // FFmpegKit (community-maintained fork, drop-in replacement for the
+    // retired com.arthenica:ffmpeg-kit-audio; same com.arthenica.ffmpegkit API).
+    // Includes libvorbis + firequalizer + atempo + astats.
+    implementation 'dev.ffmpegkit-maintained:ffmpeg-kit-audio:8.1.7'
+}
