@@ -33,3 +33,17 @@ jobs:
           tag_name: build-${{ github.run_number }}
           name: Ving build ${{ github.run_number }}
           files: Ving.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Ving-App
+          path: app/build/outputs/apk/debug/*.apk
+บ
+บ
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Ving-App
+          path: app/build/outputs/apk/debug/*.apk
